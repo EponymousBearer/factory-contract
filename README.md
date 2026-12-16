@@ -27,6 +27,19 @@ address (and Foundry's `vm.computeCreate2Address`).
 - 📘 Full theory notes and a line-by-line code walkthrough (Roman Urdu), including CREATE vs CREATE2 vs
   minimal-proxy clones (EIP-1167): [NOTES.md](NOTES.md)
 
+
+<!-- sepolia-deployment:start -->
+
+## Sepolia Testnet Deployment (verified on Etherscan)
+
+Deployed with Foundry (`forge script ... --broadcast --verify`) by `0xE4A1B4F4b145eaaE81AAf90211e35A60c1A1d7D4`. Chain ID 11155111.
+
+| Script | Contract | Address (verified source) | Tx |
+|---|---|---|---|
+| `DeployWalletFactory.s.sol` | WalletFactory | [`0xc8d996652e7c9d4b614767823f56422da10e4956`](https://sepolia.etherscan.io/address/0xc8d996652e7c9d4b614767823f56422da10e4956#code) | [`0xe7896d35…`](https://sepolia.etherscan.io/tx/0xe7896d3556d02637ae25570c4d07e614489be2b1a7ed274449907c6c862d44de) |
+
+<!-- sepolia-deployment:end -->
+
 ---
 
 ## 1. Project structure
